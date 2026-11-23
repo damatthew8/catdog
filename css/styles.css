@@ -1,0 +1,254 @@
+
+/* Derek Matthew - CatDog Pet Supplies */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #222;
+}
+
+/* Header */
+
+header {
+    background-color: #0B6B53;
+    text-align: center;
+    padding: 15px;
+}
+
+header img {
+    width: 260px;
+    max-width: 100%;
+    height: auto;
+}
+
+header h1 {
+    color: white;
+    font-size: 2em;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #084C3D;
+    text-align: center;
+    padding: 15px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F4B942;
+}
+
+/* Main Content */
+
+#main-content {
+    width: 1000px;
+    max-width: 90%;
+    margin: 30px auto;
+}
+
+/* Video Background Section */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    min-height: 400px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.color-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 35, 25, 0.55);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    padding: 30px;
+    max-width: 750px;
+}
+
+.hero p {
+    font-size: 1.3em;
+    line-height: 1.6;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* Cat and Dog Categories */
+
+.categories {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.categories h2 {
+    color: #0B6B53;
+    font-size: 2em;
+}
+
+.category-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.category {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.category h3 {
+    color: #0B6B53;
+    font-size: 1.6em;
+}
+
+.category p {
+    line-height: 1.5;
+}
+
+.category a {
+    display: inline-block;
+    background-color: #0B6B53;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.category a:hover {
+    background-color: #084C3D;
+}
+
+/* Featured Products */
+
+.featured {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.featured h2 {
+    color: #0B6B53;
+}
+
+.featured p {
+    line-height: 1.6;
+}
+
+/* Footer */
+
+footer {
+    background-color: #084C3D;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+
+    header img {
+        width: 200px;
+    }
+
+    header h1 {
+        font-size: 1.5em;
+    }
+
+    nav a {
+        margin: 5px 10px;
+        font-size: 0.9em;
+    }
+
+    #main-content {
+        max-width: 95%;
+        margin: 15px auto;
+    }
+
+    .hero {
+        height: 65vh;
+        min-height: 400px;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+
+    .hero p {
+        font-size: 1em;
+    }
+
+    .category-container {
+        flex-direction: column;
+    }
+
+    .category {
+        width: 100%;
+    }
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero video {
+        display: none;
+    }
+
+    .hero {
+        background-color: #084C3D;
+    }
+}
