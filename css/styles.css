@@ -1,4 +1,3 @@
-
 /* Derek Matthew - CatDog Pet Supplies */
 
 * {
@@ -141,8 +140,15 @@ nav a:hover {
 }
 .category {
     flex: 1;
+    min-width: 0;
     background-color: white;
     padding: 25px;
+    border-radius: 10px;
+}
+
+.category img {
+    width: 100%;
+    height: auto;
     border-radius: 10px;
 }
 
@@ -184,6 +190,12 @@ nav a:hover {
 
 .featured p {
     line-height: 1.6;
+}
+
+.featured img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
 }
 
 /* Footer */
